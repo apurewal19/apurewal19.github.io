@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<div class="intro">
+{{ content }}
+</div>
+<div class="projects">
+   {% for project in site.data.projects %}
+   <article class="card">
+      <div class="card-image"><img src="{{ project.image | relative_url }}" alt="{{ project.alt | escape }}"></div>
+      <div class="card-body">
+         <h2><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2>
+         <p>{{ project.summary }}</p>
+         <ul class="tags">
+            {% for tool in project.tools %}<li>{{ tool }}</li>{% endfor %}
+         </ul>
+      </div>
+   </article>
+   {% endfor %}
+</div>

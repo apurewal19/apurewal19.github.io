@@ -1,0 +1,58 @@
+# Projects shown as cards on the homepage, in this order.
+# To add one, copy a block and change the values.
+
+- title: 'Grocery Sales in Databricks'
+  url: '/grocery_sales_analytics_in_databricks.html'
+  image: '/images/Grocery_Sales_Dashboard.png'
+  alt: 'Grocery sales dashboard with revenue, city, category and product charts'
+  summary: 'Modelled 6.7M sales rows as a star schema and showed that month-to-month revenue swings of up to 11% came from the number of days in each month, not from demand.'
+  tools: [SQL, PySpark, Databricks, Delta Lake]
+
+- title: 'Weather Demand Planner'
+  url: '/demand_planner.html'
+  image: '/images/dashboard_static_image.png'
+  alt: 'Weather demand planner dashboard showing keyword correlation with weather'
+  summary: 'Searches for warm-weather gear rose most clearly with temperature (shorts r = 0.75), and every keyword reacted in the same week as the weather, so stock needs to be in place before the weather changes.'
+  tools: [Python, MySQL, Power BI]
+
+- title: 'Metro Vancouver Transit Analysis'
+  url: '/transit_analysis.html'
+  image: '/images/01_frequent_transit_by_city.png'
+  alt: 'Bar chart of the share of residents with frequent transit, by city'
+  summary: 'Only 52% of Metro Vancouver residents have frequent transit, and 322,000 people in Surrey have none nearby, more than any other city.'
+  tools: [Python, GeoPandas, GTFS, Census data]
+
+- title: 'SQL Layoffs Data Analysis'
+  url: '/layoffs.html'
+  image: '/images/dashboard_layoffs_static.png'
+  alt: 'Tech layoffs dashboard with totals by year, company and industry'
+  summary: 'Cleaned 2,360 messy records in SQL and found that 2022 was the worst full year for tech layoffs (160,661), with January 2023 the worst single month (84,714).'
+  tools: [SQL, Excel]
+
+- title: 'Diabetes Prediction Model Analysis'
+  url: '/diabetes.html'
+  image: '/images/diabetes_prediction_model_dashboard.png'
+  alt: 'Diabetes prediction charts covering ROC curve, accuracy and lifestyle scores'
+  summary: 'Diet and exercise alone predicted diabetes only slightly better than chance (AUC about 0.56), so lifestyle data by itself isn''t enough for a reliable model.'
+  tools: [Python, scikit-learn, pandas]
+
+- title: 'Restaurant Output Analysis'
+  url: '/rest_output_analysis.html'
+  image: '/images/rest_output_analysis_dashboard.png'
+  alt: 'Restaurant orders dashboard with sales by category, item, hour and region'
+  summary: 'Pizza brought in 64% of $5,967 in sales, and orders peaked at 1 PM and 7 PM, the shifts that need full staffing.'
+  tools: [SQL, Excel, Tableau]
+
+- title: 'MLB Payroll Analysis Dashboard'
+  url: 'https://public.tableau.com/views/MLBPayrollAnalysis_17384470881290/MLBPayrollAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+  image: '/images/mlb_payroll_analysis_dash.png'
+  alt: 'MLB payroll dashboard with payroll by team and payroll compared to wins'
+  summary: 'In 2024, payrolls ranged from about $60M (Oakland) to over $300M (Mets and Yankees). Every big spender won 85+ games, but Detroit and Kansas City matched them on roughly a third of the budget.'
+  tools: [Tableau, Excel]
+
+- title: 'Visible Minority Comparison Dashboard'
+  url: 'https://public.tableau.com/shared/DW559RMHD?:display_count=n&:origin=viz_share_link'
+  image: '/images/visible_minorities_dashboard.png'
+  alt: 'Dashboard of income by visible minority group and province in Canada'
+  summary: 'Across visible minority groups in Canada, a post-secondary degree roughly doubled average employment income (in BC, $59,550 against $28,720 with no degree). Average income ranged from $68,800 in the Northwest Territories to $39,040 in PEI.'
+  tools: [Tableau, Excel]
