@@ -1,5 +1,6 @@
 ---
 layout: home
+title: "Amritpal Purewal | Data Analyst"
 ---
 
 # Portfolio
