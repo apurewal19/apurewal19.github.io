@@ -12,7 +12,8 @@ layout: default
          <h2><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h2>
          <p>{{ project.summary }}</p>
          <ul class="tags">
-            {% for tool in project.tools %}<li>{{ tool }}</li>{% endfor %}
+            {% for tool in project.tools %}{% assign icon = site.data.tool_icons[tool] %}
+            <li>{% if icon %}<i class="icon" style="--icon: url('{{ icon | prepend: "/assets/icons/" | append: ".svg" | relative_url }}')" aria-hidden="true"></i>{% endif %}{{ tool }}</li>{% endfor %}
          </ul>
       </div>
    </article>

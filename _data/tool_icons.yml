@@ -1,0 +1,17 @@
+# Icon shown on each tool tag. Files are in assets/icons.
+# A tool that isn't listed here still shows, just without an icon.
+
+Python: python
+SQL: database
+MySQL: database
+Tableau: tableau
+Power BI: powerbi
+Excel: microsoftexcel
+PySpark: apachespark
+Databricks: databricks
+Delta Lake: layers
+pandas: pandas
+GeoPandas: geopandas
+scikit-learn: scikitlearn
+GTFS: bus
+Census data: people
