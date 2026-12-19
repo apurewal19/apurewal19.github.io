@@ -31,7 +31,31 @@
          </nav>
       </header>
       <main>
+         {% comment %} Project page links, in the order of _data/projects.yml. Projects hosted elsewhere are skipped. {% endcomment %}
+         {% assign is_project = false %}
+         {% assign previous_project = nil %}
+         {% assign next_project = nil %}
+         {% for project in site.data.projects %}
+            {% if project.url contains "://" %}{% continue %}{% endif %}
+            {% if is_project %}
+               {% assign next_project = project %}
+               {% break %}
+            {% elsif project.url == page.url %}
+               {% assign is_project = true %}
+            {% else %}
+               {% assign previous_project = project %}
+            {% endif %}
+         {% endfor %}
+         {% if is_project %}
+         <p class="back"><a href="{{ "/" | relative_url }}"><span aria-hidden="true">&larr;</span> Back to portfolio</a></p>
+         {% endif %}
          {{ content }}
+         {% if is_project %}
+         <nav class="project-nav" aria-label="More projects">
+            {% if previous_project %}<a class="previous" href="{{ previous_project.url | relative_url }}"><small>Previous project</small> {{ previous_project.title }}</a>{% endif %}
+            {% if next_project %}<a class="next" href="{{ next_project.url | relative_url }}"><small>Next project</small> {{ next_project.title }}</a>{% endif %}
+         </nav>
+         {% endif %}
       </main>
    </div>
 </body>

@@ -116,6 +116,16 @@ pre code { padding: 0; background: none; font-size: inherit; overflow-wrap: norm
 .highlight .m, .highlight .mi, .highlight .mf { color: #9c3d16; }
 .highlight .nb, .highlight .nf { color: #6a3d94; }
 
+/* Project page links */
+.back { margin: 0 0 18px; font-size: 15px; font-weight: 600; }
+.back a { text-decoration: none; }
+.back a:hover, .project-nav a:hover { text-decoration: underline; }
+.back + * { margin-top: 0; }
+.project-nav { display: flex; gap: 24px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); }
+.project-nav a { font-size: 18px; font-weight: 600; line-height: 1.4; text-decoration: none; }
+.project-nav .next { margin-left: auto; text-align: right; }
+.project-nav small { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
+
 /* Homepage */
 .intro { max-width: 720px; margin-bottom: 40px; }
 .intro p { margin: 0 0 14px; }
@@ -146,7 +156,7 @@ pre code { padding: 0; background: none; font-size: inherit; overflow-wrap: norm
 /* Tablets and phones */
 @media (max-width: 960px) {
   .wrapper { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 32px 20px; }
-  nav { display: flex; gap: 10px; }
+  header nav { display: flex; gap: 10px; }
   .role { margin: 6px 0 16px; }
   .button { margin: 0; padding: 10px 18px; }
 }
