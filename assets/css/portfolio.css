@@ -51,6 +51,7 @@ img { max-width: 100%; height: auto; }
   text-decoration: none;
   transition: background-color .15s, border-color .15s;
 }
+main .button { display: inline-block; margin: 4px 0 8px; }
 .button:hover { border-color: var(--accent); }
 .button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 .button.primary:hover { background: var(--tag-text); }

@@ -44,14 +44,14 @@
   tools: [SQL, Excel, Tableau]
 
 - title: 'MLB Payroll Analysis Dashboard'
-  url: 'https://public.tableau.com/views/MLBPayrollAnalysis_17384470881290/MLBPayrollAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link'
+  url: '/mlb_payroll_analysis.html'
   image: '/images/mlb_payroll_analysis_dash.png'
   alt: 'MLB payroll dashboard with payroll by team and payroll compared to wins'
   summary: 'In 2024, payrolls ranged from about $60M (Oakland) to over $300M (Mets and Yankees). Every big spender won 85+ games, but Detroit and Kansas City matched them on roughly a third of the budget.'
   tools: [Tableau, Excel]
 
 - title: 'Visible Minority Comparison Dashboard'
-  url: 'https://public.tableau.com/app/profile/amritpal.purewal/viz/BCPT404Group4StatCanProject/VisibleMinorityDisparitiesinCanada'
+  url: '/visible_minority_comparison.html'
   image: '/images/visible_minorities_dashboard.png'
   alt: 'Dashboard of income by visible minority group and province in Canada'
   summary: 'Across visible minority groups in Canada, a post-secondary degree roughly doubled average employment income (in BC, $59,550 against $28,720 with no degree). Average income ranged from $68,800 in the Northwest Territories to $39,040 in PEI.'
